@@ -1,3 +1,5 @@
+/home/ingimar/repos/github-dina/mediaserver-module
+
 Running in Wildfly.
 
 Database mysql on the host-system.
