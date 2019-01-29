@@ -15,8 +15,7 @@ dina@seqdb-as:~/repos/dw-vegadare$ docker-compose ps
 
 # dw-media_docker
 dina@seqdb-as:~/repos/dw-media_docker$ docker-compose ps
-           Name                         Command               State                        Ports                      
-dw-media_docker_app_1        /opt/jboss/wildfly/bin/sta ...   Up      0.0.0.0:18080->8080/tcp, 0.0.0.0:19990->9990/tcp
-dw-media_docker_db.media_1   docker-entrypoint.sh mysqld      Up      3306/tcp                                        
-dina@seqdb-as:~/repos/dw-media_docker$ 
+*            Name                         Command               State                        Ports                      
+* dw-media_docker_app_1        /opt/jboss/wildfly/bin/sta ...   Up      0.0.0.0:18080->8080/tcp, 0.0.0.0:19990->9990/tcp
+* dw-media_docker_db.media_1   docker-entrypoint.sh mysqld      Up      3306/tcp
 
