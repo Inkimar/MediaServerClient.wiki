@@ -4,6 +4,8 @@ Running in Wildfly.
 
 Database mysql on the host-system.
 
+`update media.ADMIN_CONFIG set admin_value = "media" where admin_key="relative_new_stream_url";`
+
 ` mysql> select * from ADMIN_CONFIG;`
 
 `+----+-------------+-------------------------+------------------------+`
