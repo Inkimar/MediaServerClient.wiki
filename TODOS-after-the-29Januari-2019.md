@@ -5,4 +5,6 @@
 
 3. [VEGADARE] docker-compose-file.yml , JAVA_OPTS is necessary
 
+4. [VEGADARE] , go back to the original database - problems the first time using that db (had to create one from scratch)
+
 For [MEDIASERVER] se the settings for [VEGADARE] , https://github.com/Inkimar/MediaServerClient/wiki/%5BVegadare,-WILDFLY%5D-creating-an-image,-settings-for-posting-large-files
